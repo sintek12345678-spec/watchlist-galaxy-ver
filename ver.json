@@ -3,7 +3,7 @@
   "ver": "2026-12-31.208",
   "at": "2026-12-31",
   "size": 1166913,
-  "md5": "A807661B1AB5C37ADE8D0E46B2AB6",
+  "md5": "A807661B1AB5C37ADE8F0B0A5D429529",
   "dl": "",
-  "note": ".207「龙虎榜席位 · 体验版」补字号档位（小 87%／标准 100%／大 110%／特大 122%，键位 lhs_fs，与 board_fs／zt_fs／yz_fs／mkt_fs 五套各自记忆；zoom 缩放挂 #lhsbox 并同步 min-width＝900×zoom 保住股名容量，放不下让 .boardwrap 横向滚；内联 onclick 的 lhsSetFs 已挂 window，另加 resize 重算与启动 initFs）；.208 字号这对（当前 N% ＋ 字号四档）整体移到 dbar 末尾并在「当前 N%」挂 margin-left:auto 顶到该行最右，说明文字换行，左边只留重取席位／档位／取数时间。主文件 MD5 A807661B1AB5C37ADE8D0E46B2AB6，1166913 字节；forecast_pool.js 7A25A69A7C329395B8248C448B6454E7（15388 字节）、ifind_data.js 0926E21642DAEE6B0BEF09AAD5C2FF3A（8686 字节）本轮未改。三机已对齐（本机主/index＋SMITHFAN 3 份＋C4ND8E2 2 份逐份 MD5/VER_TXT 复核）。dl 置空，不下发源码。"
+  "note": ".207「龙虎榜席位 · 体验版」补字号档位（小 87%／标准 100%／大 110%／特大 122%，键位 lhs_fs，与 board_fs／zt_fs／yz_fs／mkt_fs 五套各自记忆；zoom 缩放挂 #lhsbox 并同步 min-width＝900×zoom 保住股名容量，放不下让 .boardwrap 横向滚；内联 onclick 的 lhsSetFs 已挂 window，另加 resize 重算与启动 initFs）；.208 字号这对（当前 N% ＋ 字号四档）整体移到 dbar 末尾并在「当前 N%」挂 margin-left:auto 顶到该行最右，说明文字换行，左边只留重取席位／档位／取数时间。主文件 MD5 A807661B1AB5C37ADE8F0B0A5D429529，1166913 字节；forecast_pool.js 7A25A69A7C329395B8248C448B6454E7（15388 字节）、ifind_data.js 0926E21642DAEE6B0BEF09AAD5C2FF3A（8686 字节）本轮未改。三机已对齐（本机主/index＋SMITHFAN 3 份＋C4ND8E2 2 份逐份 MD5/VER_TXT 复核）。dl 置空，不下发源码。"
 }
